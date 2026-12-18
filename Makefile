@@ -1,4 +1,4 @@
-TAG?=1.5
+TAG?=1.8.7
 PLATFORM?=linux/amd64,linux/arm64
 
 build-push:
